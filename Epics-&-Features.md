@@ -7,9 +7,9 @@
 ### FT004 - Registro de empresa
 Permitir el registro de empresas con sus datos principales que permitan su caracterización como el tipo de empresa, las verticales de negocio a las que pertenece y su(s) localización(es) geográfica(s).
 ### FT005 - Creación de Proyecto
-Crear proyectos e indicar para cada proyecto los perfiles que va a requerir, indicando tanto los conocimientos técnicos y roles requeridos, como las habilidades blandas deseadas.
+Crear proyectos e indicar para cada proyecto los perfiles que se van a requerir, indicando tanto los conocimientos técnicos y roles requeridos, como las habilidades blandas deseadas.
 ### FT006 - Creación de escenario de pruebas
-Crear de forma automática escenarios de prueba en la nube que debe generar de forma automática la infraestructura, los depósitos de código asociados y los permisos requeridos para los candidatos.
+Crear de forma automática escenarios de prueba en la nube que deben generar de forma automática la infraestructura, los depósitos de código asociados y los permisos requeridos para los candidatos.
 # MOBILE
 ## EP003 Consulta de entrevistas programadas
 ### FT005 Breve descripción del perfil del entrevistado
