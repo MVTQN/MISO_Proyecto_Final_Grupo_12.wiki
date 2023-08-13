@@ -4,8 +4,8 @@
 Registrar los datos de los aspirantes o candidato que incluyen información personal, académica, datos técnicos y laborales.
 ### FT002 - Búsqueda y emparejamiento de candidatos.
 Buscar los mejores candidatos para una solicitud de un cliente y sugerir a la empresa aquellos que cumplan de mejor forma los requisitos, habilidades y conocimientos técnicos solicitados.
-### FT003 - Gestión de entrevistas
-Gestionar la programación de las entrevistas y su correspondiente grabación etiquetado y vinculación con un candidato para entre otras cosas definir su conocimiento en un idioma particular.
+### FT003 - Calificación automática de pruebas
+Calificar de forma automática las pruebas presentadas por los candidatos en sus aspectos técnicos y psicológicos.
 ## EP002 - Gestión de empresas y proyectos
 ### FT004 - Registro de empresa
 Permitir el registro de empresas con sus datos principales que permitan su caracterización como el tipo de empresa, las verticales de negocio a las que pertenece y su(s) localización(es) geográfica(s).
