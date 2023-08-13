@@ -20,7 +20,7 @@ Esta funcionalidad permite programar la entrevista por parte de ABC Jobs.
 ### FT008 Registrar Resultado
 Esto habilita el registro del resultado por parte del entrevistador una vez finalizada la entrevista. 
 ## EP004 Selección de un candidato y asignación a un equipo de trabajo
-### FT008 
-Registro de prueba grupal, se realiza la selección de diversos candidatos para la realización de la prueba y su respectivo registro en un grupo, para una mejor conformación del equipo de trabajo. 
 ### FT009 
+Registro de prueba grupal, se realiza la selección de diversos candidatos para la realización de la prueba y su respectivo registro en un grupo, para una mejor conformación del equipo de trabajo. 
+### FT010 
 Evaluación Periódica de equipo de trabajo a través de la calificación del personal asignado a un equipo de trabajo.
