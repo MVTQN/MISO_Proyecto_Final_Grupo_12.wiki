@@ -1,8 +1,8 @@
 # WEB
-## EP001
+## EP001 - Gestión de candidatos
 ### FT001
 ### FT002
-## EP002
+## EP002 - Gestión de empresas y proyectos
 ### FT003
 ### FT004
 # MOBILE
