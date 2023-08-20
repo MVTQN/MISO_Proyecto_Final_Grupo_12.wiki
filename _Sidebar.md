@@ -4,6 +4,7 @@
 * [Digrama de Componentes](diagrama_componentes) 
 * [Diagrama de despliegue y tecnologías ](diagrama_despliegue)
 * [Diagrama de Dominio ](Diagrama-de-dominio)
+* [Backlog de arquitectura](https://mvtqn-pyt-final-g12.atlassian.net/browse/IT-16?atlOrigin=eyJpIjoiNjExYmRiMDQ2Y2Y3NDkxNGJiNjNiNzQ1OTU0ODYwNjciLCJwIjoiaiJ9)
 -------------
 ### Estructura de desglose de trabajo 
 
