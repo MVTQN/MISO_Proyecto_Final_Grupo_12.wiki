@@ -3,7 +3,7 @@
 * [Diagrama de contexto](diagrama_contexto)
 * [Digrama de Componentes](diagrama_componentes) 
 * [Diagrama de despliegue y tecnologías ](diagrama_despliegue)
-* [Diagrama De Dominio ](Diagrama-de-dominio)
+* [Diagrama de Dominio ](Diagrama-de-dominio)
 -------------
 ### Estructura de desglose de trabajo 
 
